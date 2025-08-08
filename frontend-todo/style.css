@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+input {
+    padding: 8px;
+    width: 220px;
+}
+
+button {
+    padding: 8px 12px;
+    margin: 2px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(80, 80, 199);
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: rgb(119, 119, 220);
+}
+
+.task-item {
+    margin-top: 10px;
+}
+
+.done {
+  color: gray;
+  opacity: 0.6;
+  font-style: italic;
+}
+
+.done::before {
+  content: "✔️ ";
+  color: green;
+}
+
+
+.light-theme {
+    background-color: white;
+    color: black;
+}
+
+.dark-theme {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-theme button {
+    background-color: #656610;
+    color: black;
+}
+
+.dark-theme button:hover {
+    background-color: #96964a;
+}
